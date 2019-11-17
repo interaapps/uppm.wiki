@@ -1,3 +1,5 @@
+`IMPORTANT` phar.readonly have to be Off (or 0) in the php.ini! (On linux /etc/php/7.3/cli/php.ini)
+
 You can build projects into a phar file!
 
 ```bash
